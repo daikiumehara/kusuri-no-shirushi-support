@@ -42,6 +42,7 @@ a:focus-visible{outline:3px solid #f0ac55;outline-offset:4px;border-radius:4px}
 .text-link{display:inline-block;color:var(--blue-dark);font-weight:800;margin-top:25px}
 .closing-cta{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:42px 48px;border-radius:26px;background:#285f86;color:#fff}
 .closing-cta h2{margin:0;font-size:1.7rem}
+.review-invitation{max-width:68ch;margin:24px 0 0;color:var(--muted)}
 .button-light{background:#fff;color:#285f86;box-shadow:none;white-space:nowrap}
 .button-light:hover{background:#edf7fc}
 .site-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
@@ -63,6 +64,9 @@ a:focus-visible{outline:3px solid #f0ac55;outline-offset:4px;border-radius:4px}
 .phone-shot img{width:240px;max-height:522px;object-fit:cover;object-position:top;margin:auto;border:1px solid var(--line);border-radius:24px;box-shadow:0 12px 32px #244b671c}
 .report-shot img{width:min(100%,370px);margin:auto;border:1px solid var(--line);box-shadow:0 8px 28px #244b671c}
 .phone-shot figcaption,.report-shot figcaption{font-size:.8rem;line-height:1.6;color:var(--muted);margin:14px auto 0;max-width:290px}
+.promo-shot{margin:0;text-align:center}
+.promo-shot img{width:min(100%,390px);margin:auto;border:1px solid var(--line);border-radius:18px}
+.promo-shot figcaption{font-size:.8rem;line-height:1.6;color:var(--muted);margin:14px auto 0;max-width:390px}
 .article-help{margin:48px 0}
 .article-help h2{margin:0;font-size:1.3rem}
 .article-end{padding:5px 0 0}
